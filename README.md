@@ -30,19 +30,6 @@ A rich, cinematic "World Documentary" web application built with modern web tech
    - **Text-to-Speech Audio Tour**: Click **"Narrate Essay"** to listen to the documentary essay read aloud using the browser's Web Speech API.
    - **AI Deep Dive**: Click **"AI Deep Dive"** to generate an extended custom documentary analysis of the country on the fly using Gemini AI.
 
-## 🚀 How to Run Locally
-
-### Option 1: Using Python HTTP Server (Recommended)
-Double-click `start-server.bat` or run the following command in PowerShell / Terminal:
-```powershell
-python -m http.server 8000
-```
-Then open your browser and navigate to:
-**http://localhost:8000/**
-
-### Option 2: Direct Browser Open
-You can also open `index.html` directly in any modern browser (Chrome, Edge, Firefox, Safari). Note that some web speech or API features work best over `http://localhost`.
-
 ## 📁 Project Structure
 - `index.html` — Main semantic HTML layout, header, search bar, dropdowns, card grid, and popup modal.
 - `styles.css` — Design system with CSS variables, dark/light themes, glassmorphism, animations, and responsive breakpoints.
